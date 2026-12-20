@@ -1,0 +1,12 @@
+pushing code to git 
+
+step 1 git init
+step 2 git add .
+step 3 git config --global user.email "email"
+step 4 git config --global user.name "git user name"
+step 5 git commit --am "commit" or git commit -m "initial commit"
+step 6 git remote add origin https://github.com/mdamanshams/python-class-work.git
+ (we have to put url or link of the reposetory where you want to push your project (program) )
+step 6 git push -u origin main or git push -u origin master  
+end
+again for new reposetry skip step 3 and step 4
